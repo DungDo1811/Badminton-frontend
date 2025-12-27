@@ -38,7 +38,7 @@ export default function Register({ isOpen, onClose, onSwitchToLogin }) {
 
     try {
       // 2. GỌI API ĐĂNG KÝ
-      const response = await fetch('https://badminton-backend-gy7t.onrender.com/api/register', {
+      const response = await fetch('https://badminton-backend-f2ct.onrender.com/api/register', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ username, password }),

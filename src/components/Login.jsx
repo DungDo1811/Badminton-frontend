@@ -19,7 +19,7 @@ export default function Login({
     setIsLoading(true);
 
     try {
-      const response = await fetch('https://badminton-backend-gy7t.onrender.com/api/login', { 
+      const response = await fetch('https://badminton-backend-f2ct.onrender.com/api/login', { 
         method: "POST",
         headers: {
           "Content-Type": "application/json",
